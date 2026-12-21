@@ -18,7 +18,7 @@ demo video, transcript, and screenshots._
 
 ## Architecture
 
-![UART Register Bridge system block diagram: two clock domains linked by Gray-coded asynchronous FIFOs, command parser and register file in clk_b, UART RX/TX in clk_a, and LED/LCD output paths](docs/media/system_block_diagram.png)
+![UART Register Bridge system block diagram: two clock domains linked by Gray-coded asynchronous FIFOs, command parser and register file in clk_b, UART RX/TX in clk_a, and LED/LCD output paths](docs/media/uart_register_bridge_block_diagram.png)
 
 _System block diagram: `uart_rx` / `uart_tx` and both FIFO crossings live in the `clk_a` (100 MHz) domain; the parser, register file, LED path, and HD44780 LCD driver live in the `clk_b` (70 MHz) domain._
 
