@@ -1,0 +1,59 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Thu Dec 17 20:23:30 2026
+| Host         : build-host running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file vivado/reports/utilization.rpt
+| Design       : uart_register_bridge
+| Device       : 7a200tfbg676-2
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+-----------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+|         Instance         |            Module           | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++--------------------------+-----------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+| uart_register_bridge     |                       (top) |        376 |        376 |       0 |    0 | 461 |      0 |      0 |            0 |
+|   (uart_register_bridge) |                       (top) |          0 |          0 |       0 |    0 |   8 |      0 |      0 |            0 |
+|   u_clk_wiz              |                   clk_wiz_0 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |            0 |
+|     inst                 | clk_wiz_0_clk_wiz_0_clk_wiz |          0 |          0 |       0 |    0 |   0 |      0 |      0 |            0 |
+|   u_fifo_a2b             |                  async_fifo |         46 |         46 |       0 |    0 | 102 |      0 |      0 |            0 |
+|     u_mem                |                    fifo_mem |         30 |         30 |       0 |    0 |  72 |      0 |      0 |            0 |
+|     u_rd                 |                   fifo_rd_3 |          6 |          6 |       0 |    0 |   7 |      0 |      0 |            0 |
+|     u_sync_r2w           |                   df_sync_4 |          2 |          2 |       0 |    0 |   8 |      0 |      0 |            0 |
+|     u_sync_w2r           |                   df_sync_5 |          0 |          0 |       0 |    0 |   8 |      0 |      0 |            0 |
+|     u_wr                 |                   fifo_wr_6 |          8 |          8 |       0 |    0 |   7 |      0 |      0 |            0 |
+|   u_fifo_b2a             |  async_fifo__parameterized0 |         39 |         39 |       0 |    0 |  94 |      0 |      0 |            0 |
+|     u_mem                |    fifo_mem__parameterized0 |         19 |         19 |       0 |    0 |  64 |      0 |      0 |            0 |
+|     u_rd                 |                     fifo_rd |          4 |          4 |       0 |    0 |   7 |      0 |      0 |            0 |
+|     u_sync_r2w           |                     df_sync |          3 |          3 |       0 |    0 |   8 |      0 |      0 |            0 |
+|     u_sync_w2r           |                   df_sync_2 |          2 |          2 |       0 |    0 |   8 |      0 |      0 |            0 |
+|     u_wr                 |                     fifo_wr |         11 |         11 |       0 |    0 |   7 |      0 |      0 |            0 |
+|   u_lcd                  |                 lcd_hd44780 |        141 |        141 |       0 |    0 |  55 |      0 |      0 |            0 |
+|   u_parser               |                  cmd_parser |         46 |         46 |       0 |    0 |  20 |      0 |      0 |            0 |
+|   u_reg_file             |                    reg_file |         35 |         35 |       0 |    0 | 116 |      0 |      0 |            0 |
+|   u_rst_a                |                  Reset_Sync |          2 |          2 |       0 |    0 |   2 |      0 |      0 |            0 |
+|   u_rst_b                |                Reset_Sync_0 |          3 |          3 |       0 |    0 |   2 |      0 |      0 |            0 |
+|   u_uart_rx              |                     uart_rx |         32 |         32 |       0 |    0 |  36 |      0 |      0 |            0 |
+|     u_counter            |                     counter |          9 |          9 |       0 |    0 |   7 |      0 |      0 |            0 |
+|     u_in_sync            |                     in_sync |          0 |          0 |       0 |    0 |   2 |      0 |      0 |            0 |
+|     u_rst_sync           |                Reset_Sync_1 |          1 |          1 |       0 |    0 |   2 |      0 |      0 |            0 |
+|     u_rx_fsm             |                      rx_fsm |         12 |         12 |       0 |    0 |  15 |      0 |      0 |            0 |
+|     u_sampler            |                  data_sampl |          4 |          4 |       0 |    0 |   3 |      0 |      0 |            0 |
+|     u_tick_gen           |                    tick_gen |          6 |          6 |       0 |    0 |   7 |      0 |      0 |            0 |
+|   u_uart_tx              |                     uart_tx |         34 |         34 |       0 |    0 |  26 |      0 |      0 |            0 |
+|     u_fsm                |                      tx_fsm |         23 |         23 |       0 |    0 |  13 |      0 |      0 |            0 |
+|     u_parity             |                 parity_calc |          1 |          1 |       0 |    0 |   1 |      0 |      0 |            0 |
+|     u_serializer         |                  serializer |         10 |         10 |       0 |    0 |  12 |      0 |      0 |            0 |
++--------------------------+-----------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

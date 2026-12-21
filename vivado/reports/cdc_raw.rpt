@@ -1,0 +1,85 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Thu Dec 17 20:23:29 2026
+| Host         : build-host running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file vivado/reports/cdc_raw.rpt
+| Design       : uart_register_bridge
+| Device       : 7a200t-fbg676
+| Speed File   : -2  PRODUCTION 1.22 2018-03-21
+-----------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  -------------------------------------------------------
+CDC-1   Critical      8  1-bit unknown CDC circuitry
+CDC-3   Info          1  1-bit synchronized with ASYNC_REG property
+CDC-6   Warning       4  Multi-bit synchronized with ASYNC_REG property
+CDC-9   Info          2  Asynchronous reset synchronized with ASYNC_REG property
+CDC-15  Warning      21  Clock enable controlled CDC structure detected
+
+Source Clock: clk_out2_clk_wiz_0_1
+Destination Clock: clk_out1_clk_wiz_0_1
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                          Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  -------------------------------------  -----------------------------------------
+  1  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_fifo_a2b/u_rd/r_gray_reg[3:0]/C      u_fifo_a2b/u_sync_r2w/sync_ff1_reg[3:0]/D
+  2  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_fifo_b2a/u_wr/w_gray_reg[3:0]/C      u_fifo_b2a/u_sync_w2r/sync_ff1_reg[3:0]/D
+  3  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][5]/C  u_uart_tx/u_parity/par_bit_reg/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][0]/C  u_uart_tx/u_serializer/ser_data_reg/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][1]/C  u_uart_tx/u_serializer/shift_reg_reg[0]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][2]/C  u_uart_tx/u_serializer/shift_reg_reg[1]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][3]/C  u_uart_tx/u_serializer/shift_reg_reg[2]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][4]/C  u_uart_tx/u_serializer/shift_reg_reg[3]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][5]/C  u_uart_tx/u_serializer/shift_reg_reg[4]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][6]/C  u_uart_tx/u_serializer/shift_reg_reg[5]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_b2a/u_mem/dual_ram_reg[4][7]/C  u_uart_tx/u_serializer/shift_reg_reg[6]/D
+
+Source Clock: input port clock
+Destination Clock: clk_out1_clk_wiz_0_1
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)  Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  -------------  -----------------------------------
+  1  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  False Path  cpu_reset      u_rst_a/stages_reg[0]/CLR
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  uart_rx        u_uart_rx/u_in_sync/stages_reg[0]/D
+
+Source Clock: clk_out1_clk_wiz_0_1
+Destination Clock: clk_out2_clk_wiz_0_1
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                          Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  -------------------------------------  -----------------------------------------
+  1  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_fifo_a2b/u_wr/w_gray_reg[3:0]/C      u_fifo_a2b/u_sync_w2r/sync_ff1_reg[3:0]/D
+  2  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_fifo_b2a/u_rd/r_gray_reg[3:0]/C      u_fifo_b2a/u_sync_r2w/sync_ff1_reg[3:0]/D
+  3  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][8]/C  u_parser/FSM_onehot_state_reg[0]/D
+  4  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][8]/C  u_parser/FSM_onehot_state_reg[1]/D
+  5  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][6]/C  u_parser/FSM_onehot_state_reg[2]/D
+  6  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][2]/C  u_parser/FSM_onehot_state_reg[3]/D
+  7  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][8]/C  u_parser/FSM_onehot_state_reg[4]/D
+  8  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][8]/C  u_parser/FSM_onehot_state_reg[5]/D
+  9  CDC-1   Critical  1-bit unknown CDC circuitry                         0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][2]/C  u_parser/FSM_onehot_state_reg[6]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][0]/C  u_parser/addr_latch_reg[0]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][1]/C  u_parser/addr_latch_reg[1]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][2]/C  u_parser/addr_latch_reg[2]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][3]/C  u_parser/addr_latch_reg[3]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][6]/C  u_parser/bad_addr_reg/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][0]/C  u_parser/data_latch_reg[0]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][1]/C  u_parser/data_latch_reg[1]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][2]/C  u_parser/data_latch_reg[2]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][3]/C  u_parser/data_latch_reg[3]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][4]/C  u_parser/data_latch_reg[4]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][5]/C  u_parser/data_latch_reg[5]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][6]/C  u_parser/data_latch_reg[6]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  u_fifo_a2b/u_mem/dual_ram_reg[4][7]/C  u_parser/data_latch_reg[7]/D
+
+Source Clock: input port clock
+Destination Clock: clk_out2_clk_wiz_0_1
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)  Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  -------------  -------------------------
+  1  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  False Path  cpu_reset      u_rst_b/stages_reg[0]/CLR
+

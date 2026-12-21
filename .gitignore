@@ -1,0 +1,46 @@
+# Vivado generated project / build artifacts
+vivado/project/
+vivado/.Xil/
+vivado/*.log
+vivado/*.jou
+vivado/*.journal
+vivado/*.backup.*
+vivado/run_build_console.log
+# clk_wiz_0 output products are regenerated from clk_wiz_0.xci
+vivado/ip/clk_wiz_0/*
+!vivado/ip/clk_wiz_0/clk_wiz_0.xci
+.Xil/
+usage_statistics_webtalk.*
+
+# Simulator generated files
+sim/work/
+sim/transcript
+sim/vsim.wlf
+sim/*.mti
+sim/*.mpf
+sim/*.mpf_new
+sim/*.cr.mti
+sim/*.log
+sim/csrc/
+sim/novas.*
+sim/verdiLog/
+sim/waves/
+sim/*.do.bak
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+*.mti
+*.mpf
+*.cr.mti
+
+# Python
+__pycache__/
+*.pyc
+
+# Misc
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store
