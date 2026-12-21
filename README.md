@@ -158,9 +158,6 @@ The raw CDC findings are all on the asynchronous FIFO data/pointer crossings and
 are reviewed in `constraints/cdc_waivers.xdc`; the unwaived report is kept as
 `vivado/reports/cdc_raw.rpt`. See `vivado/README.md` for report locations and
 known Vivado methodology warnings (3 warnings: `LUTAR-1`, `TIMING-9`, `XDCC-7`).
-Committed reports are sanitized: the workstation hostname and absolute build
-paths are replaced with generic values, with timing, CDC, DRC, and utilization
-data unchanged.
 
 ## AC701 pinout summary
 
